@@ -5,7 +5,7 @@ const input=document.querySelector("#username")
 const button= document.querySelector("#button")
 
 btn.addEventListener("click", ()=>{
-    greet.innerText = "hello ayush"
+    greet.text = "hello ayush"
     greet.style.backgroundColor="Red"
     greet.style.color="White"
 })
