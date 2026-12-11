@@ -12,7 +12,7 @@ stone.addEventListener("click", () => {
     if (userChoice === computerChoice) {
         result.innerText = "Draw! Both chose Stone"
     }
-    else if (computerChoice === "scissors") {
+    else if (computerChoice === "Scissors") {
         result.innerText = "You Win! Stone beats Scissors"
     }
     else {
