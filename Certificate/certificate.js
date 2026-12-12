@@ -54,3 +54,6 @@ result.addEventListener("click",()=>{
     }
 })
 
+const certificate = document.querySelector("#certificate");
+
+
