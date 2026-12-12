@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce Website</title>
+    <link rel="stylesheet" href="web.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+
+<h1 class="title">My E-commerce Store</h1>
+    <div class="products">
+        <div class="product">
+            <img src="Shoes.png" alt="">
+            <h2>Sports Shoes</h2>
+            <p>₹1999</p>
+            <button onclick="addToCart('Sports Shoes',1999)">Add to Cart</button>
+            <button onclick="buyNow('Sports Shoes')">Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="Watch.png" alt="">
+            <h2>Smart Watch</h2>
+            <p>₹1999</p>
+            <button onclick="addToCart('Smart Watch',1999)">Add to Cart</button>
+            <button onclick="buyNow('Smart Watch')">Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="Bag.png" alt="">
+            <h2>Bag Pack</h2>
+            <p>₹1999</p>
+            <button onclick="addToCart('Bag Pack',1999)">Add to Cart</button>
+            <button onclick="buyNow('Bag Pack')">Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="Glasses.png" alt="">
+            <h2>Sun Glasses</h2>
+            <p>₹1999</p>
+            <button onclick="addToCart('Sun Glasses',1999)">Add to Cart</button>
+            <button onclick="buyNow('Sun Glasses')">Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="Speaker.png" alt="">
+            <h2>Bluetooth Speaker</h2>
+            <p>₹1999</p>
+            <button onclick="addToCart('Bluetooth Speaker',1999)">Add to Cart</button>
+            <button onclick="buyNow('Bluetooth Speaker')">Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="Laptop.png" alt="">
+            <h2>Gaming Laptop</h2>
+            <p>₹1999</p>
+            <button onclick="addToCart('Gaming Laptop',1999)">Add to Cart</button>
+            <button onclick="buyNow('Gaming Laptop')">Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="HeadPhone.png" alt="">
+            <h2>Wireless Headphone</h2>
+            <p>₹1999</p>
+            <button onclick="addToCart('Wireless Headphone',1999)">Add to Cart</button>
+            <button onclick="buyNow('Wireless Headphone')">Buy Now</button>
+        </div>
+    </div>
+
+    <h3 class="cart-title"><i class="fa-solid fa-cart-shopping"></i>Cart</h3>
+    <div id="cart"></div>
+
+    <button class="order-btn" onclick="placeOrder()">Place Order</button>
+
+    <script src="web.js"></script>
+</body>
+</html>
