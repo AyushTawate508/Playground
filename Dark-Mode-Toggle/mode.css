@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 100px;
+    background-color: white;
+    color: black;
+    transition: 0.3s;
+}
+
+.container{
+    width: 80%;
+    max-width: 500px;
+    margin: auto;
+}
+
+button{
+    padding: 12px 20px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #333;
+    color: white;
+    margin-top: 20px;
+}
+
+/* Dark Mode */
+.dark{
+    background-color: #121212;
+    color: white;
+}
+
+.dark button{
+    background-color: white;
+    color: black;
+}
