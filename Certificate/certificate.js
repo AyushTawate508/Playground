@@ -4,6 +4,7 @@ const num1=document.querySelector("#num1")
 const num2=document.querySelector("#num2")
 const num3=document.querySelector("#num3")
 const result=document.querySelector("#result")
+const certificate = document.querySelector("#certificate")
 
 result.addEventListener("click",()=>{
     let studentName = username.value.trim()
@@ -20,8 +21,8 @@ result.addEventListener("click",()=>{
     }
 
     if (num1.value === "" || num2.value === "" || num3.value === "") {
-    alert("Please enter all subject marks!");
-    return;
+    alert("Please enter all subject marks!")
+    return
     }
 
     let physics = Number(num1.value)
@@ -33,8 +34,8 @@ result.addEventListener("click",()=>{
     chemistry < 0 || chemistry > 100 ||
     math < 0 || math > 100
     ) {
-        alert("Please enter valid marks between 0 and 100!");
-        return;
+        alert("Please enter valid marks between 0 and 100!")
+        return
     }
 
     let total=physics+chemistry+math
@@ -52,8 +53,17 @@ result.addEventListener("click",()=>{
     }else{
         grade="Enter the valid number"
     }
-})
 
-const certificate = document.querySelector("#certificate");
-
+    certificate.innerHTML = `
+        <h2>Student Certificate</h2>
+        <p><strong>Name:</strong> ${studentName}</p>
+        <p><strong>Class:</strong> ${studentClass}</p>
+        <p><strong>Physics:</strong> ${physics}</p>
+        <p><strong>Chemistry:</strong> ${chemistry}</p>
+        <p><strong>Math:</strong> ${math}</p>
+        <p><strong>Total:</strong> ${total}/300</p>
+        <p><strong>Percentage:</strong> ${percentage.toFixed(2)}%</p>
+        <p><strong>Grade:</strong> ${grade}</p>
+    `;
+});
 
