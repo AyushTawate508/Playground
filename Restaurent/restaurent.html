@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodieHub Restaurant</title>
+    <link rel="stylesheet" href="restaurent.css">
+</head>
+<body>
+
+    <header>
+        <h1>🍔 FoodieHub</h1>
+        <p>Delicious Food Delivered With Love ❤️</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#cart">Cart 🛒</a>
+    </nav>
+
+    <section id="home" class="hero">
+        <h2>Welcome to FoodieHub!</h2>
+        <p>Order your favourite food online</p>
+        <a href="#menu" class="order-btn">Order Now</a>
+    </section>
+
+    <section id="menu">
+        <h2>🍽️ Our Food Menu</h2>
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search your favourite food..."
+        >
+
+        <div id="food-container"></div>
+    </section>
+
+    <section id="cart">
+        <h2>🛒 Your Cart</h2>
+
+        <div id="cart-items"></div>
+
+        <h3>Total: ₹<span id="total">0</span></h3>
+
+        <button id="checkout">Place Order</button>
+    </section>
+
+    <footer>
+        <p>© FoodieHub Restaurant | Made by Ayush ❤️</p>
+    </footer>
+
+    <script src="restaurent.js"></script>
+</body>
+</html>
